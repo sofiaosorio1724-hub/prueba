@@ -1,0 +1,37 @@
+{
+    "1": {
+        "title": "Cien años de soledad",
+        "author": "gabriel garcia",
+        "category": "horror",
+        "price": 20000,
+        "quantity": 15
+    },
+    "2": {
+        "title": "el señor de los anillos",
+        "author": "juan felipe",
+        "category": "aventura",
+        "price": 1000,
+        "quantity": 20
+    },
+    "3": {
+        "title": "psicologia",
+        "author": "Tomas correa",
+        "category": "comedia",
+        "price": 10000,
+        "quantity": 20
+    },
+    "4": {
+        "title": "el ultimo ser",
+        "author": "javier perez",
+        "category": "horror",
+        "price": 5000,
+        "quantity": 25
+    },
+    "5": {
+        "title": "felipe aventuras",
+        "author": "hilmon",
+        "category": "ciencia",
+        "price": 6000,
+        "quantity": 6
+    }
+}
